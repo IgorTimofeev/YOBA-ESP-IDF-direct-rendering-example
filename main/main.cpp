@@ -55,8 +55,10 @@ extern "C" void app_main(void) {
 		ColorModel::RGB565
    );
 
-    // Initializing renderer & assigning display as rendering target
+    // Initializing renderer without using complex shit like PSRAM
 	renderer.setup();
+
+	// Assigning display as rendering target
     renderer.setTarget(&display);
 
     // By default, display is turned off to prevent random memory garbage to be shown
