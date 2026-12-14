@@ -55,7 +55,7 @@ extern "C" void app_main(void) {
 		ColorModel::RGB565
    );
 
-    // Initializing renderer without using complex shit like PSRAM
+    // Initializing renderer without using complex shit like PSRAM or double buffering
 	renderer.setup();
 
 	// Assigning display as rendering target
